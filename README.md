@@ -28,3 +28,9 @@ O conteúdo foi organizado em **duas partes**, acompanhando as duas etapas da di
 * Daniel Cipriano
 * Keila Sales
 * Maria Trojan
+
+---
+
+<p align="center">
+  <img src="/Parte_1/assets/ed3_animacao_v2.gif" alt="Animação ED3 - Ordenação, Busca Binária e Tabela Hash" width="100%" />
+</p>
